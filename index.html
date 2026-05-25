@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Aventura em Ratatouille</title>
+</head>
+<body>
+<main>
+
+<!-- INÍCIO -->
+<div class="passo ativo" id="passo-0">
+    <img src="restaurant.png" alt="">
+    <p>
+        Você acaba de chegar ao famoso restaurante de Paris onde Linguini trabalha.
+        Durante o jantar mais importante do ano, uma confusão começa na cozinha:
+        ingredientes desaparecem, panelas queimam e o crítico gastronômico está chegando.
+        Rémy, o ratinho cozinheiro, precisa da sua ajuda rapidamente.
+    </p>
+
+    <button class="btn-proximo" data-proximo="1">Ajudar Rémy na cozinha</button>
+    <button class="btn-proximo" data-proximo="2">Tentar fugir do restaurante</button>
+</div>
+
+<!-- AJUDA -->
+<div class="passo" id="passo-1">
+    <img src="remy-cozinha.jpg" alt="">
+    <p>
+        Rémy sobe no seu ombro e te guia pela cozinha movimentada.
+        Linguini está desesperado tentando organizar os pedidos.
+        Você precisa escolher uma tarefa rapidamente.
+    </p>
+
+    <button class="btn-proximo" data-proximo="3">Preparar a sopa especial</button>
+    <button class="btn-proximo" data-proximo="4">Buscar ingredientes secretos</button>
+</div>
+
+<!-- FUGA -->
+<div class="passo" id="passo-2">
+    <img src="saida-restaurante.jpg" alt="">
+    <p>
+        Você tenta sair escondido pelos corredores do restaurante,
+        mas Skinner, o chefe mal-humorado, te encontra.
+        Ele acha que você sabe demais sobre Rémy.
+    </p>
+
+    <button class="btn-proximo" data-proximo="5">Contar a verdade sobre Rémy</button>
+    <button class="btn-proximo" data-proximo="6">Inventar uma desculpa</button>
+</div>
+
+<!-- SOPA -->
+<div class="passo" id="passo-3">
+    <p>
+        A sopa começa a ferver rápido demais.
+        Rémy percebe que falta um ingrediente especial para salvar o prato.
+    </p>
+
+    <button class="btn-proximo" data-proximo="7">Adicionar temperos secretos</button>
+    <button class="btn-proximo" data-proximo="8">Servir a sopa mesmo assim</button>
+</div>
+
+<!-- INGREDIENTES -->
+<div class="passo" id="passo-4">
+    <p>
+        Você entra no depósito escuro do restaurante.
+        Lá encontra uma receita antiga escondida por Gusteau.
+    </p>
+
+    <button class="btn-proximo" data-proximo="7">Levar a receita para Rémy</button>
+    <button class="btn-proximo" data-proximo="9">Mostrar a receita para Skinner</button>
+</div>
+
+<!-- VERDADE -->
+<div class="passo" id="passo-5">
+    <p>
+        Skinner descobre que um rato está cozinhando.
+        Ele corre para tentar capturar Rémy antes da chegada do crítico.
+    </p>
+
+    <button class="btn-proximo" data-proximo="9">Ajudar Rémy a escapar</button>
+    <button class="btn-proximo" data-proximo="10">Deixar Skinner capturar Rémy</button>
+</div>
+
+<!-- DESCULPA -->
+<div class="passo" id="passo-6">
+    <p>
+        Você tenta enganar Skinner, mas ele desconfia.
+        Enquanto isso, o crítico Anton Ego acaba de entrar no restaurante.
+    </p>
+
+    <button class="btn-proximo" data-proximo="8">Voltar para ajudar na cozinha</button>
+    <button class="btn-proximo" data-proximo="10">Continuar escondido</button>
+</div>
+
+<!-- FINAL BOM -->
+<div class="passo" id="passo-7">
+    <p>
+        <img src="uau.png" alt="">
+        Rémy prepara o melhor Ratatouille da cidade.
+        Anton Ego fica emocionado com o sabor e elogia o restaurante.
+        Linguini e Rémy viram uma dupla famosa em Paris.
+        FIM BOM.
+    </p>
+</div>
+
+<!-- FINAL NEUTRO -->
+<div class="passo" id="passo-8">
+    <p>
+        <img src="cozinha.png" alt="">
+        O jantar consegue ser servido, mas vários pratos dão errado.
+        O restaurante continua aberto, porém perde parte da fama.
+        FIM NEUTRO.
+    </p>
+</div>
+
+<!-- FINAL RUIM -->
+<div class="passo" id="passo-9">
+    <p>
+        <img src="corre.png" alt="">
+        Skinner descobre toda a verdade e expulsa Rémy do restaurante.
+        Sem ele, a cozinha perde sua magia.
+        FIM RUIM.
+    </p>
+</div>
+
+<!-- FINAL PIOR -->
+<div class="passo" id="passo-10">
+    <p>
+        <img src="image.png" alt="">
+        Anton Ego recebe uma refeição horrível e critica o restaurante.
+        O lugar fecha poucos dias depois.
+        Todos saem derrotados.
+        FIM DESASTROSO.
+    </p>
+</div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
